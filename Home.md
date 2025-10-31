@@ -13,7 +13,7 @@ La ventaja es que todos pueden editar, y se mantiene un historial de cambios.
 1. **Estructura clara:**
 * Inicio → Índice general.
 * Secciones por tema (Instalación, Arquitectura, Seguridad, etc.).
-2. **Formato consistente:
+2. **Formato consistente:**
 * Usar títulos claros (#, ## en Markdown).
 * Listas para pasos.
 * Código en bloques ``` para ejemplos.
