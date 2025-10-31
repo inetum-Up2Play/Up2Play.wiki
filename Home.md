@@ -17,33 +17,33 @@ La ventaja es que todos pueden editar, y se mantiene un historial de cambios.
 * Usar títulos claros (#, ## en Markdown).
 * Listas para pasos.
 * Código en bloques ``` para ejemplos.
-3. *Enlaces internos:*
+3. **Enlaces internos:**
 * Conectar páginas relacionadas (ej. “Ver guía de seguridad”).
-4. *Actualización continua:*
+4. **Actualización continua:**
 * Cada cambio importante en el proyecto debe reflejarse en la wiki.
-5. *Roles:*
+5. **Roles:**
 * Todos pueden editar, pero se definen responsables para revisar.
 
 ### Ejemplo de Estructura para una wiki
-*1. Introducción*
+1. **Introducción**
 - Objetivo del proyecto
 - Tecnologías usadas
 
-*2. Configuración del entorno*
+2. **Configuración del entorno**
 - Requisitos previos
 - Instalación paso a paso
 
-*3. Arquitectura*
+3. **Arquitectura**
 - Diagrama general
 - Explicación de módulos
 
-*4. Guía de desarrollo*
+4. **Guía de desarrollo**
 - Convenciones de código
 - Cómo crear una nueva funcionalidad
 
-*5. Seguridad*
+5. **Seguridad**
 - Autenticación y autorización
 - Buenas prácticas
 
-*6. FAQ*
+6. **FAQ**
 - Errores comunes y soluciones
